@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.ibrahimmohammednaji2bot.zombieattack",
+      "sha256_cert_fingerprints": [
+        "4B:6E:56:D9:3B:CD:CB:3B:E5:4B:2C:D0:BD:3F:25:62:64:41:3B:92:D7:59:DA:13:D9:28:63:4A:FD:20:5D:46"
+      ]
+    }
+  }
+]
